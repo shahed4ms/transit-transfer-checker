@@ -16,6 +16,17 @@ python3 transfer.py timetable.csv B12 09:20 6
 
 The arguments specify the timetable path, onward route, arrival time, and minimum transfer time in minutes. A departure at the exact transfer threshold is eligible.
 
+Add `--limit 3` to see up to three feasible departure times, earliest first. Repeated copies of the same departure time appear once. The default shows the first departure.
+
+```sh
+python3 transfer.py timetable.csv B12 09:20 6 --limit 3
+```
+
+```text
+09:26 (6 min after arrival)
+09:42 (22 min after arrival)
+```
+
 The tool checks one service day in local time. It does not account for delays, midnight rollover, or walking routes.
 
 ## Resume bullet
