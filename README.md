@@ -27,6 +27,16 @@ python3 transfer.py timetable.csv B12 09:20 6 --limit 3
 09:42 (22 min after arrival)
 ```
 
+Use `--max-wait` to cap the total time from arrival to departure. A departure exactly at the cap is eligible. The cap must be at least the minimum transfer time.
+
+```sh
+python3 transfer.py timetable.csv B12 09:20 6 --limit 3 --max-wait 10
+```
+
+```text
+09:26 (6 min after arrival)
+```
+
 The tool checks one service day in local time. It does not account for delays, midnight rollover, or walking routes.
 
 ## Resume bullet
