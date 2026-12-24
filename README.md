@@ -42,3 +42,12 @@ The tool checks one service day in local time. It does not account for delays, m
 ## Resume bullet
 
 Built a dependency-free Python CLI that validates transit timetable data and finds feasible connections in a single pass.
+
+
+## List timetable routes
+
+```sh
+python3 transfer.py timetable.csv --list-routes
+```
+
+This prints the distinct route names in alphabetical order, one per line. It validates the entire timetable before printing.
